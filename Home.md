@@ -2,6 +2,8 @@ Welcome-
 
 _**pi-ap**_ is a series of bash scripts that automate the configuration of a Raspberry Pi into a Wireless Access Point. Using _**pi-ap**_ is quite simple and requires really no Linux knowledge or experience.
 
+_**pi-ap**_ is really just a wrapper using a series of bash scripts to automates the configuration of ***hostapd***, ***wpa_supplicant***, ***dnsmasq*** and ***dhcpcd***.  _**pi-ap**_ additionally sets the hostname and does some other things, but delivering the AP functionality is done by automating the configuration of those (4) key services.
+
 Uses Cases:
 --
 _**pi-ap**_ is not intended to replace enterprise class WiFi solutions.  A few obvious use cases are:
