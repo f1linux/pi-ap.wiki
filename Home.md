@@ -19,6 +19,8 @@ Requirements:
 - Internet-connected Router with at least 1 port enabled for DHCP enabled
 - Ethernet Cable to uplink the Pi on eth0 to the router
 
+**NOTE**: Most ISP will ship their consumer routers with DHCP enabled on the free Ethernet port(s)
+
 Instructions:
 --
 In addition to below instructions, there's a YouTube video tutorial that demonstrates a _start-to-finish_ install of pi-ap at: [https://youtu.be/NUyRc2_YHzI](https://youtu.be/NUyRc2_YHzI). Video is 8 minutes in total, but you only need to watch the first 4 minutes of it really.
