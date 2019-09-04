@@ -29,7 +29,7 @@ In addition to below instructions, there's a YouTube video tutorial that demonst
 
 2. Login to your Pi and download _**pi-ap**_:
 
-`[git clone https://github.com/f1linux/pi-ap](git clone https://github.com/f1linux/pi-ap)`
+`git clone https://github.com/f1linux/pi-ap`
 
 3. Change working path to:
 
