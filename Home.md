@@ -55,4 +55,4 @@ Terrence Houlahan, Linux & Network Engineer
 
 [www.YouTube.com/user/LinuxEngineer](https://www.YouTube.com/user/LinuxEngineer)
 
-[www.YouTube.com/user/LinuxEngineer](https://www.YouTube.com/user/LinuxEngineer)
+[raspberrypi.stackexchange.com pi-ap](https://raspberrypi.stackexchange.com/a/104175/97613)
