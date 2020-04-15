@@ -53,6 +53,8 @@ Hope you find Pi-AP useful!
 
 Terrence Houlahan, Linux & Network Engineer
 
+[StackExchange Profile](https://raspberrypi.stackexchange.com/users/97613/f1linux)
+
 [www.YouTube.com/user/LinuxEngineer](https://www.YouTube.com/user/LinuxEngineer)
 
 [raspberrypi.stackexchange.com pi-ap](https://raspberrypi.stackexchange.com/a/104175/97613)
