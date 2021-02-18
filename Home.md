@@ -23,7 +23,7 @@ Requirements:
 
 Instructions:
 --
-In addition to below instructions, there's a YouTube video tutorial that demonstrates a _start-to-finish_ install of pi-ap at: [https://youtu.be/NUyRc2_YHzI](https://youtu.be/NUyRc2_YHzI). Video is 8 minutes in total, but you only need to watch the first 4 minutes of it really.
+In addition to below instructions, there's a YouTube video tutorial that demonstrates a _start-to-finish_ install of pi-ap at: [https://rumble.com/vdy5t1-create-a-cheap-wifi-access-point-with-a-raspberry-pi.html](https://rumble.com/vdy5t1-create-a-cheap-wifi-access-point-with-a-raspberry-pi.html). Video is 8 minutes in total, but you only need to watch the first 4 minutes of it really.
 
 1. Connect Pi to Internet connected Router via Pi's _**eth0**_ Ethernet port BEFORE continuing!
 
